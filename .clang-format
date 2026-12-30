@@ -1,0 +1,14 @@
+BasedOnStyle: Google
+ColumnLimit: 160
+
+SortIncludes: false
+IndentPPDirectives: None
+StatementMacros: [MARKUPMAP, ASSERT_TRUE, ASSERT_FALSE, TEST, CHECK]
+
+AlignArrayOfStructures: Left
+AlignConsecutiveDeclarations: true
+AllowShortFunctionsOnASingleLine: Empty
+InsertBraces: true
+
+DerivePointerAlignment: false
+PointerAlignment: Left

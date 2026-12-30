@@ -1,0 +1,6 @@
+build/
+toolchain/
+backups/
+__pycache__/
+calibration.txt
+release/
