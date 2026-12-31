@@ -13,6 +13,7 @@ On a PC, the dongle can be a normal gamepad or an [Xbox 360 controller](docs/pc-
 | `build.py` | builds it |
 | `flash.py` | backs up, flashes and restores the dongle |
 | `calibrate.py` | measures the sticks and corrects directions that stop short |
+| `release.py` | makes the [release zip](docs/building.md#the-release-zip) |
 | `docs` | the instructions |
 
 ## Quick start

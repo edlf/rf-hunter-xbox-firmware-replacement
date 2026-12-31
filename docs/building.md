@@ -27,6 +27,16 @@ A `toolchain` folder next to the main folder works too. If the toolchain is some
 
 How much the diagonals are boosted is set by `CORNER_COEFF` in `src/input.c`. It is 0.30; the official firmware has 0.11, and 0 is no boost. If you change it, build again, and give `calibrate.py` the same number with `--corner`.
 
+## The release zip
+
+```powershell
+python release.py
+```
+
+This makes `release\hunter-xbox-dongle-firmware.zip`, with the project's files and the built firmware and bootloader. It needs git, and builds everything from a copy of the files that go into the zip.
+
+If you changed the firmware, put its new sha256 on this page first. The script stops if it isn't here, and says what it has to be. Commit first too: changed files go into the zip as they are, but new files that git doesn't know are left out.
+
 ## What is different from the official firmware
 
 The modes for a PS4 and for an Xbox 360 console are left out. The Xbox 360 controller for the PC is still there.
